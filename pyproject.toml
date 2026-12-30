@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mini-index-engine"
+version = "0.1.0"
+description = "A small in-memory database/index engine in pure Python: typed tables, hash + sorted indexes, query planner with EXPLAIN, transactions, JSON persistence."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Pratyush Kumar" }]
+dependencies = []
+
+[project.scripts]
+mini-index = "mini_index.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
